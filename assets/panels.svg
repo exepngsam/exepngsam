@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="344" viewBox="0 0 1000 344" role="img" aria-label="About, Stack, and Selected Work">
+  <defs>
+    <linearGradient id="panelGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13110d" />
+      <stop offset="100%" stop-color="#0a0a0a" />
+    </linearGradient>
+    <linearGradient id="topSpec" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b08d3e" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ead6a2" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#b08d3e" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="344" fill="#0a0a0a" />
+  
+    <rect x="0" y="0" width="320" height="344" rx="8" fill="url(#panelGlass)" stroke="#272116" stroke-width="1" />
+    <line x1="20" y1="1" x2="300" y2="1" stroke="url(#topSpec)" stroke-width="1" />
+    <circle cx="26" cy="32" r="2.2" fill="#dfc278" opacity="0.4">
+      <animate attributeName="opacity" values="0.35;0.95;0.35" dur="4.2s" begin="0.0s" repeatCount="indefinite" />
+    </circle>
+    <text x="36" y="35.5" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.8">01 / ABOUT</text>
+    <text x="24" y="72" fill="#f3ead8" font-family="'Playfair Display', 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif" font-size="25" font-weight="500" letter-spacing="0.4">Profile</text>
+    <line x1="24" y1="88" x2="296" y2="88" stroke="#272116" stroke-width="1" />
+    <text x="24" y="118" fill="#f3ead8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Soumyajit Jena</text>
+    <text x="24" y="140" fill="#b6ad9b" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">AI &amp; ML Engineer</text>
+    <text x="24" y="162" fill="#b6ad9b" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">B.Tech CSE (AI/ML), Class of 2029</text>
+    <text x="24" y="184" fill="#7d652e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">ITER Bhubaneswar</text>
+    <line x1="24" y1="201" x2="296" y2="201" stroke="#272116" stroke-width="1" />
+    <text x="24" y="224" fill="#756d5f" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.6">HANDLE</text><text x="296" y="224" text-anchor="end" fill="#f3ead8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">@exepngsam</text><text x="24" y="250" fill="#756d5f" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.6">PORTFOLIO</text><text x="296" y="250" text-anchor="end" fill="#f3ead8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">soumyajit19s.in</text><text x="24" y="276" fill="#756d5f" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.6">PUBLIC REPOS</text><text x="296" y="276" text-anchor="end" fill="#f3ead8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">10</text><text x="24" y="302" fill="#756d5f" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.6">EARNED STARS</text><text x="296" y="302" text-anchor="end" fill="#f3ead8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">29</text>
+  
+    <rect x="340" y="0" width="320" height="344" rx="8" fill="url(#panelGlass)" stroke="#272116" stroke-width="1" />
+    <line x1="360" y1="1" x2="640" y2="1" stroke="url(#topSpec)" stroke-width="1" />
+    <circle cx="366" cy="32" r="2.2" fill="#dfc278" opacity="0.4">
+      <animate attributeName="opacity" values="0.35;0.95;0.35" dur="4.2s" begin="1.3s" repeatCount="indefinite" />
+    </circle>
+    <text x="376" y="35.5" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.8">02 / STACK</text>
+    <text x="364" y="72" fill="#f3ead8" font-family="'Playfair Display', 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif" font-size="25" font-weight="500" letter-spacing="0.4">Architecture</text>
+    <line x1="364" y1="88" x2="636" y2="88" stroke="#272116" stroke-width="1" /><text x="364" y="118" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2">INTERFACE</text><text x="364" y="139" fill="#f3ead8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="0.2">TypeScript · Next.js · React · Tailwind</text><line x1="364" y1="158" x2="636" y2="158" stroke="#1c1810" stroke-width="1" /><text x="364" y="182" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2">INTELLIGENCE &amp; API</text><text x="364" y="203" fill="#f3ead8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="0.2">Python · FastAPI</text><line x1="364" y1="222" x2="636" y2="222" stroke="#1c1810" stroke-width="1" /><text x="364" y="246" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2">DATA &amp; CLOUD</text><text x="364" y="267" fill="#f3ead8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="0.2">PostgreSQL · Supabase · AWS · Docker</text>
+    <line x1="364" y1="292" x2="636" y2="292" stroke="#272116" stroke-width="1" />
+    <text x="364" y="314" fill="#756d5f" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="0.4">End-to-end AI systems &amp; serverless infrastructure</text>
+  
+    <rect x="680" y="0" width="320" height="344" rx="8" fill="url(#panelGlass)" stroke="#272116" stroke-width="1" />
+    <line x1="700" y1="1" x2="980" y2="1" stroke="url(#topSpec)" stroke-width="1" />
+    <circle cx="706" cy="32" r="2.2" fill="#dfc278" opacity="0.4">
+      <animate attributeName="opacity" values="0.35;0.95;0.35" dur="4.2s" begin="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="716" y="35.5" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.8">03 / SELECTED WORK</text>
+    <text x="704" y="72" fill="#f3ead8" font-family="'Playfair Display', 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif" font-size="25" font-weight="500" letter-spacing="0.4">Flagship Builds</text>
+    <line x1="704" y1="88" x2="976" y2="88" stroke="#272116" stroke-width="1" /><text x="704" y="118" fill="#f3ead8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">TruthSeal-AI</text><text x="976" y="118" text-anchor="end" fill="#dfc278" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">&#9733; 6 <tspan fill="#756d5f">· TypeScript</tspan></text><text x="704" y="146" fill="#f3ead8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Nexora</text><text x="976" y="146" text-anchor="end" fill="#dfc278" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">&#9733; 5 <tspan fill="#756d5f">· TypeScript</tspan></text><text x="704" y="174" fill="#f3ead8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Portfolio</text><text x="976" y="174" text-anchor="end" fill="#dfc278" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">&#9733; 5 <tspan fill="#756d5f">· HTML</tspan></text><text x="704" y="202" fill="#f3ead8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">YieldWay-Ai</text><text x="976" y="202" text-anchor="end" fill="#dfc278" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">&#9733; 4 <tspan fill="#756d5f">· TypeScript</tspan></text><text x="704" y="230" fill="#f3ead8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Stark-Ai</text><text x="976" y="230" text-anchor="end" fill="#dfc278" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">&#9733; 4 <tspan fill="#756d5f">· TypeScript</tspan></text><text x="704" y="258" fill="#f3ead8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Civicfix-ai</text><text x="976" y="258" text-anchor="end" fill="#dfc278" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">&#9733; 4 <tspan fill="#756d5f">· TypeScript</tspan></text>
+    <line x1="704" y1="284" x2="976" y2="284" stroke="#272116" stroke-width="1" />
+    <text x="704" y="303" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="2.2">RECENT</text>
+    <text x="704" y="320" fill="#b6ad9b" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">GridMind-Ai · arm32-matrix-calculator</text>
+</svg>

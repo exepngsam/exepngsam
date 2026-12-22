@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="178" viewBox="0 0 1000 178" role="img" aria-label="Live GitHub Contribution Statistics">
+  <defs>
+    <clipPath id="statsClip">
+      <rect x="1" y="1" width="998" height="176" rx="8" />
+    </clipPath>
+    <linearGradient id="statsShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b08d3e" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ead6a2" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#b08d3e" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="176" rx="8" fill="#0a0a0a" stroke="#272116" stroke-width="1" />
+
+  <text x="30" y="29" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.8">06 / LIVE TELEMETRY</text>
+  <text x="970" y="29" text-anchor="end" fill="#756d5f" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">2025-12-21 — 2026-12-22</text>
+
+  <line x1="1" y1="43" x2="999" y2="43" stroke="#272116" stroke-width="1" />
+  <g clip-path="url(#statsClip)">
+    <rect x="-240" y="42.5" width="240" height="1.2" fill="url(#statsShimmer)">
+      <animate attributeName="x" from="-240" to="1040" dur="8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <text x="100.0" y="76" text-anchor="middle" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2">TOTAL CONTRIBUTIONS</text><text x="100.0" y="122" text-anchor="middle" fill="#f3ead8" font-family="'Playfair Display', 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif" font-size="38" font-weight="500">174</text><text x="100.0" y="147" text-anchor="middle" fill="#756d5f" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Past 367 days</text><line x1="200.0" y1="54" x2="200.0" y2="154" stroke="#272116" stroke-width="1" /><text x="300.0" y="76" text-anchor="middle" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2">ACTIVE DAYS</text><text x="300.0" y="122" text-anchor="middle" fill="#dfc278" font-family="'Playfair Display', 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif" font-size="38" font-weight="500">23</text><text x="300.0" y="147" text-anchor="middle" fill="#756d5f" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">6.3% of calendar</text><line x1="400.0" y1="54" x2="400.0" y2="154" stroke="#272116" stroke-width="1" /><text x="500.0" y="76" text-anchor="middle" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2">EMPTY DAYS</text><text x="500.0" y="122" text-anchor="middle" fill="#b6ad9b" font-family="'Playfair Display', 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif" font-size="38" font-weight="500">344</text><text x="500.0" y="147" text-anchor="middle" fill="#756d5f" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Consumed in stream</text><line x1="600.0" y1="54" x2="600.0" y2="154" stroke="#272116" stroke-width="1" /><text x="700.0" y="76" text-anchor="middle" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2">LONGEST STREAK</text><text x="700.0" y="122" text-anchor="middle" fill="#f3ead8" font-family="'Playfair Display', 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif" font-size="38" font-weight="500">6d</text><text x="700.0" y="147" text-anchor="middle" fill="#756d5f" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Sep 15 – Sep 20</text><line x1="800.0" y1="54" x2="800.0" y2="154" stroke="#272116" stroke-width="1" /><text x="900.0" y="76" text-anchor="middle" fill="#b08d3e" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2">BEST DAY</text><text x="900.0" y="122" text-anchor="middle" fill="#dfc278" font-family="'Playfair Display', 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif" font-size="38" font-weight="500">31</text><text x="900.0" y="147" text-anchor="middle" fill="#756d5f" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">2026-09-18</text>
+</svg>

@@ -1,143 +1,95 @@
 <div align="center">
 
-<!-- iOS 27 Liquid Glass Animated Hero Banner -->
-<img src="./header-liquid-glass.svg" alt="Sam // AI Architect & Builder" width="100%" style="max-width: 960px;" />
-
-<br />
-
-<!-- Unified CyberDeck OS Dual-Pane Terminal (3D Quantum Core & Neofetch Telemetry - Matches Header Banner Width) -->
-<img src="./terminal-card.svg" alt="CyberDeck OS Dual-Pane Terminal" width="100%" style="max-width: 960px;" />
-
-<br />
-
-<!-- Autonomous CyberDeck Snake AI Contribution Game (60 FPS, Live Score & Dot Counter) -->
-<img src="./github-contribution-grid-snake.svg" alt="CyberDeck Autonomous Snake Game" width="100%" style="max-width: 960px;" />
-
-<br />
-
-</div>
-
----
-
-<div align="center">
-
-## 🤝 Connect
-
-<a href="https://github.com/exepngsam"><img src="https://skillicons.dev/icons?i=github" width="52" height="52" alt="GitHub" /></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://linkedin.com"><img src="https://skillicons.dev/icons?i=linkedin" width="52" height="52" alt="LinkedIn" /></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:loudbiology@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="52" height="52" alt="Gmail" /></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://portfolio19s.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" width="52" height="52" alt="Portfolio" /></a>
+<a href="https://soumyajit19s.in/">
+  <img src="./assets/header.svg" alt="Soumyajit Jena — AI &amp; ML Engineer" width="100%" />
+</a>
 
 <br /><br />
 
-## 💻 Tech Stack
+<img src="./assets/panels.svg" alt="Profile, Architecture Stack, and Selected Work" width="100%" />
 
-<!-- Row 1 -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,mysql,docker,git,github,vscode,html,css,cpp,aws" alt="Tech Stack Row 1" />
-</p>
+<br /><br />
 
-<!-- Row 2 -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,pytorch,tensorflow,gcp,tailwind" alt="Tech Stack Row 2" />
-</p>
+<img src="./assets/city.svg" alt="3D Isometric Contribution City" width="100%" />
 
-<br />
+<br /><br />
 
-## 📊 GitHub Stats &amp; Telemetry
+<img src="./assets/fish.svg" alt="Animated Contribution Stream" width="100%" />
 
-<!-- 100% Reliable, Self-Contained Animated Stats Matrix & Activity Wave -->
-<img src="./github-stats-animated.svg" alt="GitHub Telemetry & Activity Wave" width="100%" style="max-width: 960px;" />
+<br /><br />
 
-<br />
-
-<!-- Dedicated CyberDeck Live Streak & Weekly Velocity Spectrum Card -->
-<img src="./github-streak-cyberdeck.svg" alt="CyberDeck Live Streak & Weekly Velocity Spectrum" width="100%" style="max-width: 960px;" />
+<img src="./assets/stats.svg" alt="Contribution Telemetry Summary" width="100%" />
 
 </div>
+
+<br />
 
 ---
 
-## 🚀 Featured Platforms &amp; Systems
-
 <div align="center">
 
-<!-- Totally Animated Projects Dashboard Card (Screenshot 4) -->
-<img src="./projects-animated.svg" alt="Featured Platforms &amp; Systems Dashboard" width="100%" style="max-width: 960px;" />
-
-</div>
+### Selected Repositories
 
 <br />
 
-<!-- Direct Clickable Links & Documentation -->
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/exepngsam/Nexora">Nexora</a></h3>
-      <p><strong>Autonomous AI Incident Coordination Platform</strong> that turns operational incidents into immediate action. Powered by Featherless AI &amp; Caspian for reasoning, autonomous escalation, and real-time coordination.</p>
-      <p>
-        <a href="https://nexora-three-mu.vercel.app"><b>🌐 Live Demo</b></a> • 
-        <code>TypeScript</code> <code>Featherless AI</code> <code>Next.js</code>
-      </p>
+    <td width="50%" align="center">
+      <a href="https://github.com/exepngsam/TruthSeal-AI">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=exepngsam&repo=TruthSeal-AI&bg_color=0a0a0a&border_color=272116&title_color=dfc278&text_color=b6ad9b&icon_color=b08d3e" alt="TruthSeal-AI" width="100%" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/exepngsam/Stark-Ai">Stark-Ai</a></h3>
-      <p><strong>Futuristic Personal AI Operating System</strong> that transforms natural-language commands into automated intelligent workflows, agentic tool execution, and continuous real-time assistance.</p>
-      <p>
-        <a href="https://starkai-fawn.vercel.app/"><b>🌐 Live Demo</b></a> • 
-        <code>TypeScript</code> <code>Agentic AI</code> <code>Automation</code>
-      </p>
+    <td width="50%" align="center">
+      <a href="https://github.com/exepngsam/Nexora">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=exepngsam&repo=Nexora&bg_color=0a0a0a&border_color=272116&title_color=dfc278&text_color=b6ad9b&icon_color=b08d3e" alt="Nexora" width="100%" />
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/exepngsam/TruthSeal-AI">TruthSeal AI</a></h3>
-      <p><strong>Digital Trust &amp; Media Forensics Platform</strong> combining cryptographic verification, AI forensic analysis, provenance tracking, and credential revocation to detect manipulated communications.</p>
-      <p>
-        <a href="https://truth-seal-ai.vercel.app"><b>🌐 Live Demo</b></a> • 
-        <code>Cryptographic Verification</code> <code>Media Forensics</code>
-      </p>
+    <td width="50%" align="center">
+      <a href="https://github.com/exepngsam/YieldWay-Ai">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=exepngsam&repo=YieldWay-Ai&bg_color=0a0a0a&border_color=272116&title_color=dfc278&text_color=b6ad9b&icon_color=b08d3e" alt="YieldWay-Ai" width="100%" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🌾 <a href="https://github.com/exepngsam/YieldWay-Ai">YieldWay AI</a></h3>
-      <p><strong>100% Serverless AgriTech Logistics Engine</strong> engineered for the 'Bharat Builds' AWS Hackathon. Powered by Amazon Bedrock (GenAI), Next.js, and AWS CDK to mitigate post-harvest supply loss.</p>
-      <p>
-        <a href="https://frontend-lake-zeta-88.vercel.app"><b>🌐 Live Demo</b></a> • 
-        <code>AWS Bedrock</code> <code>AWS CDK</code> <code>Serverless</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏙️ <a href="https://github.com/exepngsam/Civicfix-ai">CivicFix AI</a></h3>
-      <p><strong>AI-Powered Civic Issue Intelligence &amp; Resolution Engine</strong> built on AWS with automated severity detection, duplicate deduplication, and real-time escalation workflows.</p>
-      <p>
-        <a href="https://civicfix-ai-roan.vercel.app"><b>🌐 Live Demo</b></a> • 
-        <code>AWS Cloud</code> <code>Next.js</code> <code>Issue Deduplication</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✨ <a href="https://github.com/exepngsam/Portfolio">Terminal OS &amp; Physics Engine</a></h3>
-      <p><strong>Brutalist Zero-Bloat Portfolio OS</strong> featuring an interactive local AI chatbot, an 800-node 3D particle physics simulation, and custom system-level UI components.</p>
-      <p>
-        <a href="https://portfolio19s.vercel.app/"><b>🌐 Live Demo</b></a> • 
-        <code>3D Physics Engine</code> <code>Zero-Bloat</code> <code>Local AI</code>
-      </p>
+    <td width="50%" align="center">
+      <a href="https://github.com/exepngsam/Civicfix-ai">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=exepngsam&repo=Civicfix-ai&bg_color=0a0a0a&border_color=272116&title_color=dfc278&text_color=b6ad9b&icon_color=b08d3e" alt="Civicfix-ai" width="100%" />
+      </a>
     </td>
   </tr>
 </table>
 
+</div>
+
+<br />
+
 ---
 
 <div align="center">
 
-```
->>> [CONNECTION ESTABLISHED] ~ ping exepngsam.dev: 0.12ms (status: optimal)
-```
+### Live Telemetry
 
-**Crafted with pure SMIL vector animations &amp; Liquid Glass iOS aesthetics.**
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=exepngsam&show_icons=true&bg_color=0a0a0a&border_color=272116&title_color=dfc278&text_color=f3ead8&icon_color=b08d3e&ring_color=b08d3e" alt="GitHub Stats" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://streak-stats.demolab.com?user=exepngsam&background=0a0a0a&border=272116&stroke=272116&ring=b08d3e&fire=dfc278&currStreakNum=f3ead8&sideNums=f3ead8&currStreakLabel=b08d3e&sideLabels=b08d3e&dates=756d5f" alt="GitHub Streak" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=exepngsam&theme=github_dark" alt="GitHub Activity Graph" width="88%" />
+
+<br /><br />
+
+---
+
+<sub><a href="https://soumyajit19s.in/">soumyajit19s.in</a> &nbsp;&middot;&nbsp; ITER Bhubaneswar &nbsp;&middot;&nbsp; B.Tech CSE (AI/ML) ’29</sub>
 
 </div>
