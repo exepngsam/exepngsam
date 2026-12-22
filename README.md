@@ -1,36 +1,24 @@
 <div align="center">
 
 <a href="https://soumyajit19s.in/">
-  <img src="./assets/header.svg" alt="Soumyajit Jena — AI &amp; ML Engineer" width="100%" />
+  <img src="./assets/header.svg" alt="Sam — AI &amp; ML Engineer" width="100%" />
 </a>
-
-<br /><br />
 
 <img src="./assets/panels.svg" alt="Profile, Architecture Stack, and Selected Work" width="100%" />
 
-<br /><br />
-
 <img src="./assets/city.svg" alt="3D Isometric Contribution City" width="100%" />
 
-<br /><br />
-
 <img src="./assets/fish.svg" alt="Animated Contribution Stream" width="100%" />
-
-<br /><br />
 
 <img src="./assets/stats.svg" alt="Contribution Telemetry Summary" width="100%" />
 
 </div>
-
-<br />
 
 ---
 
 <div align="center">
 
 ### Selected Repositories
-
-<br />
 
 <table>
   <tr>
@@ -61,15 +49,11 @@
 
 </div>
 
-<br />
-
 ---
 
 <div align="center">
 
 ### Live Telemetry
-
-<br />
 
 <table>
   <tr>
@@ -82,11 +66,7 @@
   </tr>
 </table>
 
-<br />
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=exepngsam&theme=github_dark" alt="GitHub Activity Graph" width="88%" />
-
-<br /><br />
 
 ---
 

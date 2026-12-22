@@ -320,16 +320,16 @@ def corner_marks(x: float, y: float, w: float, h: float, size: float = 12.0, col
 
 
 def build_header_svg() -> str:
-    w, h = 1000, 300
+    w, h = 1000, 244
     rng = random.Random(2029)
 
     stars_markup: List[str] = []
     # Pinpoint stars avoiding the center title block
     placed = 0
-    while placed < 52:
+    while placed < 48:
         sx = rng.uniform(28, w - 28)
-        sy = rng.uniform(22, h - 22)
-        if 255 <= sx <= 745 and 82 <= sy <= 228:
+        sy = rng.uniform(20, h - 20)
+        if 275 <= sx <= 725 and 60 <= sy <= 190:
             continue
         r = rng.uniform(0.55, 1.35)
         color = GOLD_PALE if placed % 3 == 0 else IVORY
@@ -346,7 +346,7 @@ def build_header_svg() -> str:
         placed += 1
 
     # Four subtle 4-point diamond glints in outer quadrants
-    glints = [(118, 72, 6.5, 4.8, 0.4), (884, 66, 7.0, 5.4, 1.9), (146, 230, 5.5, 6.1, 3.1), (852, 224, 6.0, 5.2, 2.3)]
+    glints = [(118, 60, 6.5, 4.8, 0.4), (884, 56, 7.0, 5.4, 1.9), (146, 186, 5.5, 6.1, 3.1), (852, 182, 6.0, 5.2, 2.3)]
     for gx, gy, gs, gd, gb in glints:
         d = (
             f"M {gx} {gy - gs} Q {gx} {gy} {gx + gs} {gy} "
@@ -359,7 +359,7 @@ def build_header_svg() -> str:
             f"</path>"
         )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Soumyajit Jena — AI and ML Engineer">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Sam — AI and ML Engineer">
   <defs>
     <clipPath id="hdrClip">
       <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="8" />
@@ -415,24 +415,24 @@ def build_header_svg() -> str:
 
   <!-- Floating serif name & editorial title -->
   <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3.5; 0 0" dur="6.8s"
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="6.8s"
       keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite" />
 
-    <text x="500" y="86" text-anchor="middle" fill="{GOLD}" font-family="{FONT_SANS}"
+    <text x="500" y="64" text-anchor="middle" fill="{GOLD}" font-family="{FONT_SANS}"
       font-size="10.5" font-weight="500" letter-spacing="4.6">EXEPNGSAM  ·  ATELIER &amp; ENGINEERING</text>
 
-    <text x="500" y="152" text-anchor="middle" fill="url(#nameGrad)" font-family="{FONT_SERIF}"
-      font-size="54" font-weight="500" letter-spacing="1.2">Soumyajit Jena</text>
+    <text x="500" y="120" text-anchor="middle" fill="url(#nameGrad)" font-family="{FONT_SERIF}"
+      font-size="56" font-weight="500" letter-spacing="2.4">Sam</text>
 
     <!-- Centered gold ornament rule -->
-    <rect x="360" y="176" width="280" height="1" fill="url(#ruleFade)" />
-    <polygon points="500,172.5 503.5,176.5 500,180.5 496.5,176.5" fill="{GOLD_BRIGHT}" />
+    <rect x="360" y="140" width="280" height="1" fill="url(#ruleFade)" />
+    <polygon points="500,136.5 503.5,140.5 500,144.5 496.5,140.5" fill="{GOLD_BRIGHT}" />
 
-    <text x="500" y="210" text-anchor="middle" fill="{IVORY_MUTED}" font-family="{FONT_SANS}"
+    <text x="500" y="172" text-anchor="middle" fill="{IVORY_MUTED}" font-family="{FONT_SANS}"
       font-size="13.5" font-weight="400" letter-spacing="0.8">AI &amp; ML Engineer  ·  B.Tech CSE (AI/ML) ’29  ·  ITER Bhubaneswar</text>
   </g>
 
-  <text x="500" y="264" text-anchor="middle" fill="{GOLD_MUTED}" font-family="{FONT_SANS}"
+  <text x="500" y="214" text-anchor="middle" fill="{GOLD_MUTED}" font-family="{FONT_SANS}"
     font-size="10" font-weight="500" letter-spacing="3.6">SOUMYAJIT19S.IN</text>
 </svg>'''
 
@@ -475,7 +475,7 @@ def build_panels_svg(repos: Dict[str, RepoInfo]) -> str:
     p1 = (
         panel_shell(p1x, "01 / ABOUT", "Profile", 0.0)
         + f'''
-    <text x="{p1x + 24}" y="118" fill="{IVORY}" font-family="{FONT_SANS}" font-size="13.5" font-weight="500">Soumyajit Jena</text>
+    <text x="{p1x + 24}" y="118" fill="{IVORY}" font-family="{FONT_SANS}" font-size="13.5" font-weight="500">Sam</text>
     <text x="{p1x + 24}" y="140" fill="{IVORY_MUTED}" font-family="{FONT_SANS}" font-size="12.5">AI &amp; ML Engineer</text>
     <text x="{p1x + 24}" y="162" fill="{IVORY_MUTED}" font-family="{FONT_SANS}" font-size="12.5">B.Tech CSE (AI/ML), Class of 2029</text>
     <text x="{p1x + 24}" y="184" fill="{GOLD_MUTED}" font-family="{FONT_SANS}" font-size="12">ITER Bhubaneswar</text>
@@ -556,11 +556,11 @@ def build_panels_svg(repos: Dict[str, RepoInfo]) -> str:
 
 
 def build_city_svg(cal: CalendarStats) -> str:
-    w, h = 1000, 624
+    w, h = 1000, 586
     tw = 14.2
     th = 7.1
     origin_x = 172.0
-    origin_y = 148.0
+    origin_y = 120.0
 
     # Subtle base plinth shadow beneath the entire 53x7 island
     def iso_center(col: float, row: float) -> Tuple[float, float]:
@@ -751,14 +751,14 @@ def _quad_bezier_len(p0: Tuple[float, float], p1: Tuple[float, float], p2: Tuple
 
 
 def build_fish_svg(cal: CalendarStats) -> str:
-    w, h = 1000, 268
+    w, h = 1000, 254
     cols = cal.max_col + 1  # 53
     cell = 13.5
     gap = 3.5
     step = cell + gap
     grid_w = cols * step - gap
     x0 = (w - grid_w) / 2.0
-    y0 = 90.0
+    y0 = 88.0
 
     day_map: Dict[Tuple[int, int], DayEntry] = {(d.col, d.row): d for d in cal.days}
 
@@ -815,7 +815,7 @@ def build_fish_svg(cal: CalendarStats) -> str:
         mx = x0 + m_col * step
         if mx - last_label_x >= 32.0:
             month_labels.append(
-                f'<text x="{mx:.1f}" y="77" fill="{IVORY_DIM}" font-family="{FONT_SANS}" '
+                f'<text x="{mx:.1f}" y="76" fill="{IVORY_DIM}" font-family="{FONT_SANS}" '
                 f'font-size="9" letter-spacing="1.2">{m_name}</text>'
             )
             last_label_x = mx
@@ -952,14 +952,14 @@ def build_fish_svg(cal: CalendarStats) -> str:
   {fish_markup}
 
   <!-- Bottom Summary Line -->
-  <line x1="34" y1="{h - 40}" x2="{w - 34}" y2="{h - 40}" stroke="{BORDER}" stroke-width="1" />
-  <text x="34" y="{h - 17}" fill="{IVORY_DIM}" font-family="{FONT_SANS}" font-size="10" letter-spacing="1.5">{cal.empty_days} EMPTY DAYS CONSUMED PER CYCLE  ·  {cal.active_days} ACTIVE DAYS PRESERVED</text>
-  <text x="{w - 34}" y="{h - 17}" text-anchor="end" fill="{GOLD_MUTED}" font-family="{FONT_MONO}" font-size="10">CYCLE {int(dur_s)}S · SMIL</text>
+  <line x1="34" y1="{h - 34}" x2="{w - 34}" y2="{h - 34}" stroke="{BORDER}" stroke-width="1" />
+  <text x="34" y="{h - 14}" fill="{IVORY_DIM}" font-family="{FONT_SANS}" font-size="10" letter-spacing="1.5">{cal.empty_days} EMPTY DAYS CONSUMED PER CYCLE  ·  {cal.active_days} ACTIVE DAYS PRESERVED</text>
+  <text x="{w - 34}" y="{h - 14}" text-anchor="end" fill="{GOLD_MUTED}" font-family="{FONT_MONO}" font-size="10">CYCLE {int(dur_s)}S · SMIL</text>
 </svg>'''
 
 
 def build_stats_svg(cal: CalendarStats) -> str:
-    w, h = 1000, 178
+    w, h = 1000, 158
     active_pct = (cal.active_days / len(cal.days) * 100.0) if cal.days else 0.0
     if cal.longest_streak <= 0:
         streak_sub = "No active streak"
@@ -981,17 +981,17 @@ def build_stats_svg(cal: CalendarStats) -> str:
     for i, (label, val, sub, val_color) in enumerate(metrics):
         cx = i * col_w + col_w / 2.0
         sep = (
-            f'<line x1="{i * col_w:.1f}" y1="54" x2="{i * col_w:.1f}" y2="154" stroke="{BORDER}" stroke-width="1" />'
+            f'<line x1="{i * col_w:.1f}" y1="50" x2="{i * col_w:.1f}" y2="140" stroke="{BORDER}" stroke-width="1" />'
             if i > 0
             else ""
         )
         cols_svg.append(
             sep
-            + f'<text x="{cx:.1f}" y="76" text-anchor="middle" fill="{GOLD}" font-family="{FONT_SANS}" '
+            + f'<text x="{cx:.1f}" y="68" text-anchor="middle" fill="{GOLD}" font-family="{FONT_SANS}" '
             f'font-size="9.5" font-weight="600" letter-spacing="2.2">{esc(label)}</text>'
-            f'<text x="{cx:.1f}" y="122" text-anchor="middle" fill="{val_color}" font-family="{FONT_SERIF}" '
+            f'<text x="{cx:.1f}" y="112" text-anchor="middle" fill="{val_color}" font-family="{FONT_SERIF}" '
             f'font-size="38" font-weight="500">{esc(val)}</text>'
-            f'<text x="{cx:.1f}" y="147" text-anchor="middle" fill="{IVORY_DIM}" font-family="{FONT_SANS}" '
+            f'<text x="{cx:.1f}" y="135" text-anchor="middle" fill="{IVORY_DIM}" font-family="{FONT_SANS}" '
             f'font-size="11">{esc(sub)}</text>'
         )
 
