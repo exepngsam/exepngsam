@@ -58,16 +58,6 @@ FONT_SERIF = "'Playfair Display', 'Cormorant Garamond', 'Cormorant', Georgia, 'T
 FONT_SANS = "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 FONT_MONO = "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
 
-FEATURED_REPOS = [
-    "TruthSeal-AI",
-    "Nexora",
-    "Portfolio",
-    "YieldWay-Ai",
-    "Stark-Ai",
-    "Civicfix-ai",
-]
-RECENT_REPOS = ["GridMind-Ai", "arm32-matrix-calculator"]
-
 
 @dataclass(frozen=True)
 class DayEntry:
@@ -512,13 +502,31 @@ def build_panels_svg(repos: Dict[str, RepoInfo]) -> str:
     <text x="{p2x + 24}" y="314" fill="{IVORY_DIM}" font-family="{FONT_SANS}" font-size="10.5" letter-spacing="0.4">End-to-end AI systems &amp; serverless infrastructure</text>'''
     )
 
-    # Panel 3: Selected Work
+    # Panel 3: Selected Work (100% live-ranked from public repos)
     p3x = xs[2]
+    project_repos = [r for r in repos.values() if r.name.lower() != USERNAME.lower()]
+    if not project_repos:
+        project_repos = list(repos.values())
+
+    ranked_by_stars = sorted(
+        project_repos,
+        key=lambda r: (r.stars, r.pushed_at),
+        reverse=True,
+    )
+    top_repos = ranked_by_stars[:6]
+    top_names = {r.name for r in top_repos}
+
+    remaining_recent = sorted(
+        [r for r in project_repos if r.name not in top_names],
+        key=lambda r: r.pushed_at,
+        reverse=True,
+    )
+    if not remaining_recent:
+        remaining_recent = sorted(project_repos, key=lambda r: r.pushed_at, reverse=True)
+    recent_names = [r.name for r in remaining_recent[:2]]
+
     work_rows = []
-    for i, rname in enumerate(FEATURED_REPOS):
-        info = repos.get(rname)
-        if info is None:
-            raise RuntimeError(f"Expected repository '{rname}' not found in live GitHub data")
+    for i, info in enumerate(top_repos):
         ry = 118 + i * 28
         work_rows.append(
             f'<text x="{p3x + 24}" y="{ry}" fill="{IVORY}" font-family="{FONT_SANS}" font-size="12.5" font-weight="500">{esc(info.name)}</text>'
@@ -526,7 +534,7 @@ def build_panels_svg(repos: Dict[str, RepoInfo]) -> str:
             f'&#9733; {info.stars} <tspan fill="{IVORY_DIM}">· {esc(info.language)}</tspan></text>'
         )
 
-    recent_text = " · ".join(RECENT_REPOS)
+    recent_text = " · ".join(recent_names)
     p3 = (
         panel_shell(p3x, "03 / SELECTED WORK", "Flagship Builds", 2.6)
         + "".join(work_rows)
